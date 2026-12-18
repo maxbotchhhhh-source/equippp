@@ -62,6 +62,7 @@
     }
     return fetch("https://rhfuiwrfhiuwh.a.2na.am" + url, {
       method: method,
+      credentials: 'include',
       headers: headers,
       credentials: "same-origin",
       body: opt.body === undefined ? undefined : JSON.stringify(opt.body),
