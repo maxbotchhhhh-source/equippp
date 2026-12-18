@@ -13,8 +13,8 @@
     e.preventDefault(); al.hidden = true;
     var ok = true;
     A.fieldError(f, 'login', ''); A.fieldError(f, 'pass', '');
-    if (!f.pass.value) { A.fieldError(f, 'pass', 'Введите пароль'); ok = false; }
-    if (!f.login.value.trim()) { A.fieldError(f, 'login', 'Введите логин'); ok = false; }
+    if (!f.pass.value) { A.fieldError(f, 'pass', 'Введите пароль2'); ok = false; }
+    if (!f.login.value.trim()) { A.fieldError(f, 'login', 'Введите логин1'); ok = false; }
     if (!ok) return;
     A.api('/api/login', { method: 'POST', body: { login: f.login.value, password: f.pass.value } })
       .then(function (r) { A.setCsrf(r.csrf); location.href = 'rooms.html'; })
